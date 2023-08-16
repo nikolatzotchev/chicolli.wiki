@@ -6,7 +6,7 @@ Right mouse click is used for quitting the tool.
 
 Mouse wheel scroll makes the line thicker/slimmer
 
-![fffffffffffffffff](https://imgur.com/FgDIoW8.gif)
+![](https://imgur.com/FgDIoW8.gif)
 
 # Tools
 

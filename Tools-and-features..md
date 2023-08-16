@@ -1,10 +1,12 @@
 # Basics
 
-Left mouse click is used for drawing (exactly as in pain or any other drawing/sketching application). 
+Left mouse click is used for drawing (exactly as in paint or any other drawing/sketching application). 
 
 Right mouse click is used for quitting the tool.
 
 Mouse wheel scroll makes the line thicker/slimmer
+![](https://im.ezgif.com/tmp/ezgif-1-3dc71afc8d.gif)
+
 
 # Tools
 

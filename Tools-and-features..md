@@ -5,8 +5,8 @@ Left mouse click is used for drawing (exactly as in paint or any other drawing/s
 Right mouse click is used for quitting the tool.
 
 Mouse wheel scroll makes the line thicker/slimmer
-![](https://im.ezgif.com/tmp/ezgif-1-3dc71afc8d.gif)
 
+![fffffffffffffffff](https://imgur.com/FgDIoW8.gif)
 
 # Tools
 

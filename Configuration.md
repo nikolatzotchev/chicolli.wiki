@@ -29,3 +29,23 @@ The configuration file must not list every tool, so for example, the following i
 By having this, the only thing that chicolli will do once is started is to draw on the screen until the right mouse button is pressed.
 
 As of right now, only **single** char shortcuts can be configured for the tools. (The keyboard is exclusive to the application, so this should not be a huge concern)
+# Cursors
+
+The tool supports different cursors for the tools, in order to change the cursor one has to add the cursor file to the directory `cursors` in the configuration directory.
+As of right now, 3 different cursors are supported:
+* pencil
+* arrow
+* rectangle
+
+An example cursors can be found in the repository in the [cursors folder](https://github.com/nikolatzotchev/chicolli/tree/master/cursors).(just copy it to the chicolli config folder).
+
+By default, there will be no change in the cursor, the behaviour of gtk4_layer_shell is not really stable (at least in my case, the curors are often not changed, or completely random others are used).
+
+The cursors file may be different supported formats, the only important thing is their name (should be exactly as described, e.g pencil.png or pencil.jpg)
+
+If for one type, more than one cursor exists, the behaviour is not specified.
+
+The cursors should also point in the tor left corner (example below), otherwise they will be misplaced.
+![](https://github.com/nikolatzotchev/chicolli/blob/master/cursors/pencil.png)
+
+They are also scaled, so the original size can be arbitrary.
